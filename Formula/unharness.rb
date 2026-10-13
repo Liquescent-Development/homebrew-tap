@@ -1,25 +1,25 @@
 class Unharness < Formula
   desc "A vendor-neutral TUI and CLI runner for AI coding agents"
   homepage "https://github.com/Liquescent-Development/unharness"
-  version "0.8.0"
+  version "0.9.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Liquescent-Development/unharness/releases/download/v0.8.0/unharness-aarch64-apple-darwin.tar.xz"
-      sha256 "35509747c26e5dade7a7ff6fd6430527d19ac7a760b210cdb1648b310ebc06bf"
+      url "https://github.com/Liquescent-Development/unharness/releases/download/v0.9.0/unharness-aarch64-apple-darwin.tar.xz"
+      sha256 "e10100f4413db232cb5bb2b4fda6e8b3581fe8a6fe0372b1b9a5dbb44cdef1c8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Liquescent-Development/unharness/releases/download/v0.8.0/unharness-x86_64-apple-darwin.tar.xz"
-      sha256 "ae14e8b889aab649c32fd4c9f024f28798f4929abd7deeab2bad30379504e670"
+      url "https://github.com/Liquescent-Development/unharness/releases/download/v0.9.0/unharness-x86_64-apple-darwin.tar.xz"
+      sha256 "426205d111562b28110bae65c42aaf87c403435729459b1dab855aebe24346f1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Liquescent-Development/unharness/releases/download/v0.8.0/unharness-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6bb0ac28437c1f19a3370a8bda2e69a69b7b4464d211436f56229cb15f9ef39f"
+      url "https://github.com/Liquescent-Development/unharness/releases/download/v0.9.0/unharness-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c96f5d1f8a5b50664d12630e71c34d86a5d2c2d970f29bce0030e679d22f5e6e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Liquescent-Development/unharness/releases/download/v0.8.0/unharness-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9a71d9eb8d1e02bbbd49128575005c931b43799a28af6fbdbbd5433870a7765a"
+      url "https://github.com/Liquescent-Development/unharness/releases/download/v0.9.0/unharness-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ad96eeb925e29dd3ede2e175ec6d1033dc17dee34e69f4a23b897b58f512de7a"
     end
   end
   license "AGPL-3.0-or-later"
